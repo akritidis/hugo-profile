@@ -1,0 +1,110 @@
+baseURL: "https://pages.dev"
+locale: "en-us"
+title: "Dimitrios Akritidis | Software Engineer"
+theme: "hugo-profile"
+
+params:
+  title: "Dimitrios Akritidis"
+  description: "Software Engineer | PHP & Backend Development"
+  favicon: "/da.png"
+
+  hero:
+    enable: true
+    intro: "Hi, my name is"
+    title: "Dimitrios Akritidis."
+    subtitle: "Software Engineer"
+    content: "Experienced Web Developer skilled in PHP, DBs and scalable backend systems."
+    button:
+      enable: true
+      name: "Contact Me"
+      url: "mailto:akritidis.dim@gmail.com"
+    socialLinks:
+      fontAwesomeIcons:
+        - icon: fab fa-linkedin
+          url: https://linkedin.com/in/akritidis/
+        - icon: fab fa-github
+          url: https://github.com/akritidis/
+    image: /images/profile.jpg
+
+  about:
+    enable: true
+    title: "About Me"
+    content: >-
+      Experienced Web Developer with a demonstrated history of working in the web
+      development industry. Skilled in PHP & databases. Strong engineering
+      professional with a Master's Degree focused in Advanced Computer Systems -
+      Cloud Computing & eCommerce from Aristoteleion Panepistimion Thessalonikis.
+    skills:
+      enable: true
+      title: "Core Technologies & Skills:"
+      items:
+        - "PHP"
+        - "Laravel"
+        - "Databases (SQL / NoSQL)"
+        - "Linux"
+        - "Model-View-Controller (MVC)"
+        - "Cloud Computing"
+
+  experience:
+    enable: true
+    items:
+      - job: "Software Developer II"
+        company: "Aylo"
+        date: "April 2024 - Present"
+        info:
+          enable: false
+        content: "Nicosia, Cyprus"
+
+      - job: "Back End Developer"
+        company: "Find"
+        date: "June 2021 - March 2024"
+        info:
+          enable: false
+        content: "Kalamariá, Central Macedonia, Greece"
+
+      - job: "Web Developer"
+        company: "Orion Worldwide"
+        date: "February 2021 - May 2021"
+        info:
+          enable: false
+        content: "Thessaloniki, Greece"
+
+      - job: "Computer Science Teacher"
+        company: "Ministry of Education"
+        date: "February 2021 - May 2021"
+        info:
+          enable: false
+        content: "Thessaloniki, Greece"
+
+      - job: "Software Engineer"
+        company: "VIDAVO S.A."
+        date: "November 2020 - February 2021"
+        info:
+          enable: false
+        content: "Thessaloniki, Greece"
+
+      - job: "Web Developer"
+        company: "BetDataServices"
+        date: "September 2017 - October 2019"
+        info:
+          enable: false
+        content: "Thessaloniki, Greece"
+
+  education:
+    enable: true
+    items:
+      - title: "Master's Degree, Advanced Computer Systems - Cloud Computing & eCommerce"
+        school:
+          name: "Aristoteleion Panepistimion Thessalonikis"
+        date: "2015 - 2017"
+
+      - title: "Bachelor's Degree, Informatics & Communications"
+        school:
+          name: "Technological Educational Institute of Central Macedonia"
+        date: "2009 - 2014"
+
+  contact:
+    enable: true
+    content: "Feel free to reach out for backend opportunities or technical discussions."
+    email: akritidis.dim@gmail.com
+    btnName: "Send Email"
